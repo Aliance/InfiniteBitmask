@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "aliance/bitmask",
-            "version": "4.0.0",
+            "version": "4.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Aliance/Bitmask.git",
-                "reference": "86e19d4d2f14bbf7626d88793e8594b21c6507ec"
+                "reference": "aa98e959d063bb9600715cdfafd9d8019215db46"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Aliance/Bitmask/zipball/86e19d4d2f14bbf7626d88793e8594b21c6507ec",
-                "reference": "86e19d4d2f14bbf7626d88793e8594b21c6507ec",
+                "url": "https://api.github.com/repos/Aliance/Bitmask/zipball/aa98e959d063bb9600715cdfafd9d8019215db46",
+                "reference": "aa98e959d063bb9600715cdfafd9d8019215db46",
                 "shasum": ""
             },
             "require": {
@@ -54,9 +54,9 @@
             "support": {
                 "email": "lesnykh.ilja@gmail.com",
                 "issues": "https://github.com/Aliance/Bitmask/issues",
-                "source": "https://github.com/Aliance/Bitmask/tree/4.0.0"
+                "source": "https://github.com/Aliance/Bitmask/tree/4.1.0"
             },
-            "time": "2026-06-15T10:34:11+00:00"
+            "time": "2026-11-23T20:08:27+00:00"
         }
     ],
     "packages-dev": [
